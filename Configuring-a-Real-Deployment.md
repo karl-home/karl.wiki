@@ -1,5 +1,17 @@
 The Wiki contains the information for building a real smart home around the home cloud.
 
+## Installation
+
+Follow the steps from the [README](https://github.com/karl-home/karl) to install code dependencies and build the binaries. From the dedicated computer, start the controller:
+
+`cd karl-controller && ./target/release/karl-controller --dashboard --autoconfirm &`
+
+For simplicity, on the same computer, start the host:
+
+`cd karl-host && sudo ./target/release/karl-host &`
+
+Note that there can be any number of hosts on any number of computers, as long as they are connected to the same local network and can communicate with the controller.
+
 ## Building Karl Sensors
 
 Karl sensor code must use the provided sensor SDK to publish data according to the home cloud's execution model.
